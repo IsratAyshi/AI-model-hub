@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "title": "ChatGPT",
+    "description": "Versatile AI assistant for writing, coding, and research.\nHandles text, images, and complex queries with ease.",
+    "price": 20,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg",
+    "status": "popular"
+  },
+  {
+    "id": 2,
+    "title": "Claude",
+    "description": "Powerful AI for long-context analysis and coding.\nSafe, thoughtful responses with strong reasoning.",
+    "price": 20,
+    "image": "https://th.bing.com/th/id/OIP.tkL5azZ9GmOlrDDWwO4mNQHaHa?w=163&h=180&c=7&r=0&o=7&pid=1.7&rm=3",
+    "status": "popular"
+  },
+  {
+    "id": 3,
+    "title": "Google Gemini",
+    "description": "Multimodal AI integrated with Google ecosystem.\nExcellent for research, images, and productivity.",
+    "price": 20,
+    "image": "https://th.bing.com/th/id/OIP._WDfvQvxfvR6kj28AvHM_AHaHa?w=150&h=150&c=6&o=7&pid=1.7&rm=3",
+    "status": "popular"
+  },
+  {
+    "id": 4,
+    "title": "Grok",
+    "description": "Helpful and maximally truthful AI by xAI.\nReal-time knowledge with a touch of humor.",
+    "price": 0,
+    "image": "https://tse4.mm.bing.net/th/id/OIP.yAnpGORv_jLNzWfLfA8ZSwAAAA?pid=ImgDet&w=197&h=197&c=7&o=7&rm=3",
+    "status": "favourite"
+  },
+  {
+    "id": 5,
+    "title": "Midjourney",
+    "description": "Leading AI art generator for stunning images.\nCreates beautiful visuals from text prompts.",
+    "price": 10,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Midjourney_Emblem.png",
+    "status": "popular"
+  },
+  {
+    "id": 6,
+    "title": "Perplexity AI",
+    "description": "AI-powered search engine with cited sources.\nFast, accurate research and answers.",
+    "price": 20,
+    "image": "https://tse1.mm.bing.net/th/id/OIP.UlJtM5xdvwVdRtsWH8sFpwHaHa?pid=ImgDet&w=199&h=199&c=7&o=7&rm=3",
+    "status": "mostwanted"
+  },
+  {
+    "id": 7,
+    "title": "ElevenLabs",
+    "description": "Premium AI voice generation and cloning.\nRealistic speech for content and media.",
+    "price": 5,
+    "image": "https://cdn.simpleicons.org/elevenlabs",
+    "status": "favourite"
+  },
+  {
+    "id": 8,
+    "title": "NotebookLM",
+    "description": "Google's AI for document analysis and podcasts.\nSummarizes notes into engaging audio overviews.",
+    "price": 0,
+    "image": "https://tse4.mm.bing.net/th/id/OIP.1aWmaz2Yxyd1jBBtc5Yt5AHaHa?pid=ImgDet&w=203&h=203&c=7&o=7&rm=3",
+    "status": "mostwanted"
+  },
+  {
+    "id": 9,
+    "title": "Cursor",
+    "description": "AI-native code editor built for developers.\nAccelerates coding with powerful agentic features.",
+    "price": 20,
+    "image": "https://cursor.com/favicon.ico",
+    "status": "popular"
+  },
+  {
+    "id": 10,
+    "title": "GitHub Copilot",
+    "description": "AI pair programmer integrated in your IDE.\nSuggests code, tests, and fixes in real-time.",
+    "price": 10,
+    "image": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+    "status": "popular"
+  },
+  {
+    "id": 11,
+    "title": "Runway",
+    "description": "Advanced AI video and motion generation.\nTransforms text and images into cinematic clips.",
+    "price": 15,
+    "image": "https://logowik.com/content/uploads/images/runway-ai5327.logowik.com.webp",
+    "status": "mostwanted"
+  },
+  {
+    "id": 12,
+    "title": "Synthesia",
+    "description": "Create professional AI avatar videos easily.\nPerfect for training, marketing, and explainer content.",
+    "price": 29,
+    "image": "https://tse2.mm.bing.net/th/id/OIP.qxUbjV2c2C5-CEx-twKR3gHaHa?pid=ImgDet&w=199&h=199&c=7&o=7&rm=3",
+    "status": "popular"
+  },
+  {
+    "id": 13,
+    "title": "Adobe Firefly",
+    "description": "Ethical AI image and video tools for creatives.\nSeamlessly integrated with Photoshop and more.",
+    "price": 0,
+    "image": "https://www.adobe.com/favicon.ico",
+    "status": "favourite"
+  },
+  {
+    "id": 14,
+    "title": "HeyGen",
+    "description": "AI avatars with voice cloning for videos.\nPersonalized talking heads in multiple languages.",
+    "price": 29,
+    "image": "https://www.heygen.com/favicon.ico",
+    "status": "mostwanted"
+  },
+  {
+    "id": 15,
+    "title": "Notion AI",
+    "description": "AI assistant inside your workspace.\nSummarizes, writes, and organizes notes effortlessly.",
+    "price": 10,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png",
+    "status": "favourite"
+  },
+  {
+    "id": 16,
+    "title": "Microsoft Copilot",
+    "description": "AI integrated across Microsoft 365 apps.\nBoosts productivity in Word, Excel, Teams & more.",
+    "price": 30,
+    "image": "https://copilot.microsoft.com/favicon.ico",
+    "status": "popular"
+  }
+]
